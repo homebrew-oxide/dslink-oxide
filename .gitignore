@@ -2,3 +2,4 @@
 /target-*
 .DS_Store
 /ds/target
+/ds/*.nds
