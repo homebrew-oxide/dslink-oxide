@@ -1,0 +1,7 @@
+dslink-oxide is a Rust rewrite of dslink.
+
+Upstream: https://github.com/devkitPro/dslink
+Based on commit: 48305e1ee5efc773704d1b06a0accf0f88355d07
+
+This is an altered version and not the original software. The upstream
+license and copyright notices apply and are kept in LICENSE.
