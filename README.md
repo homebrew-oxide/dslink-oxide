@@ -18,25 +18,18 @@ dslink-oxide sends homebrew to a Nintendo DS over Wi-Fi and starts it there, a R
 You need [rustup](https://rustup.rs), which reads `rust-toolchain.toml` and gets the toolchain.
 
 ```sh
-# get the repository
-git clone https://github.com/homebrew-oxide/dslink-oxide
-# install the computer program
-cargo install --locked --path dslink-oxide/crates/dslink
-```
-
-The DS program depends on three libraries by path, so they must lie next to this repository:
-
-```sh
-git clone https://github.com/homebrew-oxide/calico-oxide
-git clone https://github.com/homebrew-oxide/libnds-oxide
-git clone https://github.com/homebrew-oxide/dswifi-oxide
+# the computer program, into ~/.cargo/bin
+cargo install --locked --git https://github.com/homebrew-oxide/dslink-oxide dslink
+# packs the DS program
+cargo install --locked --git https://github.com/homebrew-oxide/ndstool-oxide ndstool
 ```
 
 ## Quick start
 
-Build the DS program and pack it with `ndstool` of devkitPro:
+Build the DS program and pack it with `ndstool` of [ndstool-oxide](https://github.com/homebrew-oxide/ndstool-oxide):
 
 ```sh
+git clone https://github.com/homebrew-oxide/dslink-oxide
 cd dslink-oxide/ds
 # the two processors of the DS
 cargo build-arm9 --release
@@ -75,6 +68,8 @@ cargo test
 ```
 
 This tests the computer program. Run the same command in `ds/` for the rules of what the DS program accepts.
+
+To build against local checkouts of the libraries of the DS program, pass `cargo --config <file>` with a `[patch."https://github.com/homebrew-oxide/<name>"]` table for each that names the paths of its crates, and do not commit the resulting `Cargo.lock`.
 
 ## Built with
 
