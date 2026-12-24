@@ -1,0 +1,13 @@
+[package]
+name = "dslink-arm7"
+description = "Drives the wireless hardware for the DS program"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+calico.workspace = true
+
+[lints.rust]
+unsafe_code = "deny"

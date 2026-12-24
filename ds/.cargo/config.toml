@@ -1,0 +1,8 @@
+# The memory of the ARM7 only holds the wireless drivers when the code is small.
+[alias]
+build-arm9 = "build -p dslink-arm9 --target armv5te-none-eabi -Zbuild-std=core,alloc -Zbuild-std-features=compiler-builtins-mem"
+build-arm7 = "build -p dslink-arm7 --target thumbv4t-none-eabi --config profile.release.opt-level='s' --config profile.dev.opt-level='s' --config profile.dev.lto='fat' -Zbuild-std=core,alloc -Zbuild-std-features=compiler-builtins-mem"
+
+# Equal functions may not be merged, because DSi code lives in memory that is not there in DS mode.
+[target.thumbv4t-none-eabi]
+rustflags = ["-Zmerge-functions=disabled"]

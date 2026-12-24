@@ -1,0 +1,16 @@
+[package]
+name = "dslink-arm9"
+description = "Waits for a program from the computer and starts it"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+calico.workspace = true
+dslink-rules.workspace = true
+dswifi.workspace = true
+nds.workspace = true
+
+[lints.rust]
+unsafe_code = "deny"
