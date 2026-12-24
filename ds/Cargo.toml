@@ -10,10 +10,10 @@ edition = "2024"
 license = "GPL-2.0-or-later"
 
 [workspace.dependencies]
-calico = { path = "../../calico-oxide/crates/calico" }
+calico = { git = "https://github.com/homebrew-oxide/calico-oxide" }
 dslink-rules = { path = "rules" }
-dswifi = { path = "../../dswifi-oxide/crates/dswifi" }
-nds = { path = "../../libnds-oxide/crates/nds" }
+dswifi = { git = "https://github.com/homebrew-oxide/dswifi-oxide" }
+nds = { git = "https://github.com/homebrew-oxide/libnds-oxide" }
 
 [profile.dev]
 panic = "abort"

@@ -31,6 +31,7 @@ dependencies = [
 [[package]]
 name = "calico"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/calico-oxide#eb975bd01b83a476a9b2f77e149a4a71f1374f54"
 dependencies = [
  "calico-abi",
  "calico-dev",
@@ -41,10 +42,12 @@ dependencies = [
 [[package]]
 name = "calico-abi"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/calico-oxide#eb975bd01b83a476a9b2f77e149a4a71f1374f54"
 
 [[package]]
 name = "calico-dev"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/calico-oxide#eb975bd01b83a476a9b2f77e149a4a71f1374f54"
 dependencies = [
  "calico-abi",
 ]
@@ -52,6 +55,7 @@ dependencies = [
 [[package]]
 name = "calico-hw"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/calico-oxide#eb975bd01b83a476a9b2f77e149a4a71f1374f54"
 dependencies = [
  "calico-abi",
  "calico-dev",
@@ -61,6 +65,7 @@ dependencies = [
 [[package]]
 name = "calico-sched"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/calico-oxide#eb975bd01b83a476a9b2f77e149a4a71f1374f54"
 
 [[package]]
 name = "dslink-arm7"
@@ -86,6 +91,7 @@ version = "0.1.0"
 [[package]]
 name = "dswifi"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/dswifi-oxide#4196e5b4d1e2f06eddb9473ce800c881198e38a4"
 dependencies = [
  "bytemuck",
  "calico",
@@ -97,10 +103,12 @@ dependencies = [
 [[package]]
 name = "dswifi-ip"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/dswifi-oxide#4196e5b4d1e2f06eddb9473ce800c881198e38a4"
 
 [[package]]
 name = "nds"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnds-oxide#0b7068cdf34dfc5ad9b63340ce62f46a2688b90c"
 dependencies = [
  "calico",
  "nds-common",
@@ -111,6 +119,7 @@ dependencies = [
 [[package]]
 name = "nds-common"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnds-oxide#0b7068cdf34dfc5ad9b63340ce62f46a2688b90c"
 dependencies = [
  "calico",
  "nds-core",
@@ -119,6 +128,7 @@ dependencies = [
 [[package]]
 name = "nds-core"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnds-oxide#0b7068cdf34dfc5ad9b63340ce62f46a2688b90c"
 dependencies = [
  "bitflags",
  "calico-abi",
@@ -128,6 +138,7 @@ dependencies = [
 [[package]]
 name = "nds-hw"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnds-oxide#0b7068cdf34dfc5ad9b63340ce62f46a2688b90c"
 dependencies = [
  "calico-abi",
  "calico-hw",
