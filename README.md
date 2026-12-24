@@ -19,7 +19,7 @@ You need [rustup](https://rustup.rs), which reads `rust-toolchain.toml` and gets
 
 ```sh
 # get the repository
-git clone https://github.com/DevYukine/dslink-oxide
+git clone https://github.com/homebrew-oxide/dslink-oxide
 # install the computer program
 cargo install --locked --path dslink-oxide/crates/dslink
 ```
@@ -27,9 +27,9 @@ cargo install --locked --path dslink-oxide/crates/dslink
 The DS program depends on three libraries by path, so they must lie next to this repository:
 
 ```sh
-git clone https://github.com/DevYukine/calico-oxide
-git clone https://github.com/DevYukine/libnds-oxide
-git clone https://github.com/DevYukine/dswifi-oxide
+git clone https://github.com/homebrew-oxide/calico-oxide
+git clone https://github.com/homebrew-oxide/libnds-oxide
+git clone https://github.com/homebrew-oxide/dswifi-oxide
 ```
 
 ## Quick start
@@ -78,9 +78,9 @@ This tests the computer program. Run the same command in `ds/` for the rules of 
 
 ## Built with
 
-- **[calico-oxide](https://github.com/DevYukine/calico-oxide)**: system layer of both processors
-- **[libnds-oxide](https://github.com/DevYukine/libnds-oxide)**: screen output of the DS program
-- **[dswifi-oxide](https://github.com/DevYukine/dswifi-oxide)**: Wi-Fi
+- **[calico-oxide](https://github.com/homebrew-oxide/calico-oxide)**: system layer of both processors
+- **[libnds-oxide](https://github.com/homebrew-oxide/libnds-oxide)**: screen output of the DS program
+- **[dswifi-oxide](https://github.com/homebrew-oxide/dswifi-oxide)**: Wi-Fi
 
 ## Contributing
 
