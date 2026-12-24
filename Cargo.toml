@@ -1,6 +1,8 @@
 [workspace]
 resolver = "3"
 members = ["crates/dslink"]
+# The DS program needs the console libraries next to this repository, the computer program does not.
+exclude = ["ds"]
 
 [workspace.package]
 version = "0.1.0"

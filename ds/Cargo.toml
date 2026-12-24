@@ -1,0 +1,25 @@
+[workspace]
+resolver = "3"
+members = ["arm7", "arm9", "rules"]
+# The two programs build for one of the two processors only.
+default-members = ["rules"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "GPL-2.0-or-later"
+
+[workspace.dependencies]
+calico = { path = "../../calico-oxide/crates/calico" }
+dslink-rules = { path = "rules" }
+dswifi = { path = "../../dswifi-oxide/crates/dswifi" }
+nds = { path = "../../libnds-oxide/crates/nds" }
+
+[profile.dev]
+panic = "abort"
+opt-level = 1
+
+[profile.release]
+panic = "abort"
+lto = "fat"
+codegen-units = 1
